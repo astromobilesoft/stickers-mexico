@@ -3,6 +3,24 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"12diciembre1",
+         "name":"Virgen de Guadalupe 1",
+         "animated_sticker_pack":false,
+         "stickers":"15"
+      },
+      {
+         "identifier":"12diciembre2",
+         "name":"Virgen de Guadalupe 2",
+         "animated_sticker_pack":false,
+         "stickers":"16"
+      },
+      {
+         "identifier":"12diciembre3",
+         "name":"Virgen de Guadalupe 3",
+         "animated_sticker_pack":false,
+         "stickers":"16"
+      },
+      {
          "identifier":"8diciembre2",
          "name":"Árbol de Navidad",
          "animated_sticker_pack":false,
@@ -873,18 +891,6 @@
          "name":"Feliz Año 2024 (2)",
          "animated_sticker_pack":true,
          "stickers":"17"
-      },
-      {
-         "identifier":"12diciembre1",
-         "name":"Virgen de Guadalupe 1",
-         "animated_sticker_pack":false,
-         "stickers":"15"
-      },
-      {
-         "identifier":"12diciembre2",
-         "name":"Virgen de Guadalupe 2",
-         "animated_sticker_pack":false,
-         "stickers":"16"
       },
       {
          "identifier":"felizcumple5",
